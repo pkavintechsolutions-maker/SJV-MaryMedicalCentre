@@ -1,0 +1,39 @@
+
+.doctors-heading { padding-block: clamp(1rem, 2.6vw, 2rem); }
+.doctors-heading .wrap { display: flex; align-items: baseline; flex-wrap: wrap; gap: .4rem 1.3rem; }
+.doctors-heading h1 { font-size: clamp(2rem, 4vw, 3.25rem); }
+.doctors-directory { padding-top: clamp(1rem, 2.6vw, 2rem); }
+.doctor-feature {
+  display: grid;
+  grid-template-columns: minmax(12rem, 1fr) minmax(0, 2fr);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 1.4rem;
+  box-shadow: 0 14px 36px #30141e12;
+}
+.doctor-portrait {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  object-position: center top;
+}
+.doctor-copy { padding: clamp(1.25rem, 4vw, 3rem); }
+.doctor-copy .qualification { font-weight: 750; color: var(--dark); }
+.doctor-copy .actions { align-items: center; margin-top: 1.25rem; }
+.doctor-specialists { padding-top: clamp(2rem, 5vw, 3.5rem); }
+.specialty-shortcuts { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: 1.1rem; }
+.specialty-shortcuts a {
+  border: 1px solid var(--line);
+  border-radius: 2rem;
+  background: var(--light);
+  padding: .55rem .85rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+.specialty-shortcuts a:hover { background: #f5dce0; }
+@media (max-width: 620px) {
+  .doctor-feature { grid-template-columns: 1fr; }
+  .doctor-copy { grid-row: 1; }
+  .doctor-portrait { width: min(100%, 23rem); height: auto; justify-self: center; }
+}

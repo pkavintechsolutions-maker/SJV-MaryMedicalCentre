@@ -1,0 +1,5 @@
+
+.departments-directory .service-tile { scroll-margin-top: 1rem; }
+.departments-directory .service-tile:target { outline: 2px solid var(--accent); outline-offset: 3px; }
+.departments-directory .service-tile .text-link { display: inline-block; margin-top: .9rem; }
+.departments-directory .service-tile:nth-child(even) .service-icon { background: #f7ecdb; }

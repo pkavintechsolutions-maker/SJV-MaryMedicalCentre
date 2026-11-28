@@ -1,0 +1,9 @@
+.careers-layout { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.5rem; }
+.career-roles { display: grid; gap: .65rem; padding: 0; margin: 1rem 0 0; list-style: none; }
+.career-roles li { padding: .85rem 1rem; border: 1px solid var(--line); border-radius: .75rem; color: var(--ink); font-weight: 750; }
+.career-requirements ul { margin-bottom: 0; padding-left: 1.25rem; }
+.career-requirements li + li { margin-top: .4rem; }
+.career-contact { grid-column: 1 / -1; margin-top: 0; }
+.career-links { display: grid; justify-items: start; gap: .6rem; }
+.career-links > a:not(.button) { color: #fff1e5; overflow-wrap: anywhere; }
+@media (max-width: 650px) { .careers-layout { grid-template-columns: minmax(0,1fr); } }

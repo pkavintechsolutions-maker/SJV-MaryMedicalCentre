@@ -1,0 +1,2 @@
+.appointment{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.appointment .button{margin-top:.35rem}
+@media(max-width:650px){.appointment{grid-template-columns:1fr}}
