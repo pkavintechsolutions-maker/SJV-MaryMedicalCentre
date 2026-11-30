@@ -1,1 +1,18 @@
-.news-directory .card img{aspect-ratio:16/10;object-fit:cover}.filter{max-width:30rem}
+.event-list > h2 { margin-bottom: 1rem; }
+.event-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: 1.2rem;
+  overflow: hidden;
+  background: var(--light);
+}
+.event-feature img { width: 100%; height: 100%; max-height: 23rem; object-fit: cover; }
+.event-copy { padding: clamp(1.1rem, 4vw, 2.4rem); }
+.event-copy h3 { font-size: clamp(1.35rem, 3vw, 2.25rem); }
+.event-copy .button { margin-top: 1rem; }
+@media (max-width: 650px) {
+  .event-feature { grid-template-columns: minmax(0, 1fr); }
+  .event-feature img { max-height: 17rem; }
+}

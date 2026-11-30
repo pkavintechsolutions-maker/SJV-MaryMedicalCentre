@@ -1,1 +1,1 @@
-filterCards(document.querySelector('.news-directory'));
+// Event listings use standard HTML links.
