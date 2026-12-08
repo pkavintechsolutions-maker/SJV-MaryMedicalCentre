@@ -11,7 +11,7 @@
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 1.4rem;
-  box-shadow: 0 14px 36px #30141e12;
+  box-shadow: 0 14px 36px #07363812;
 }
 .doctor-portrait {
   width: clamp(10rem, 20vw, 14rem);
@@ -34,7 +34,7 @@
   font-weight: 650;
   text-decoration: none;
 }
-.specialty-shortcuts a:hover { background: #f5dce0; }
+.specialty-shortcuts a:hover { background: #d6ede7; }
 @media (max-width: 620px) {
   .doctor-feature { grid-template-columns: 1fr; }
   .doctor-copy { grid-row: 1; }
